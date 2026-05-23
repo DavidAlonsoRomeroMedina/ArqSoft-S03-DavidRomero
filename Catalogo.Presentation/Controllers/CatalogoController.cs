@@ -2,7 +2,7 @@
 using CatalogoApp.Domain.Models;
 using Microsoft.AspNetCore.Mvc;
 
-namespace CatalogoApp.Presentation.Controllers
+namespace Catalogo.Presentation.Controllers // <-- Namespace unificado
 {
     public class CatalogoController : Controller
     {

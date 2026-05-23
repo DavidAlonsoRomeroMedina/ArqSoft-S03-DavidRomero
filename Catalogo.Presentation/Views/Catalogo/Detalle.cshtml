@@ -1,8 +1,19 @@
 ﻿@model CatalogoApp.Domain.Models.Item
-<h1>@Model.Titulo</h1>
-<p><strong>Género:</strong> @Model.Genero</p>
-<p><strong>Consola:</strong> @Model.Consola</p>
-<p><strong>Año:</strong> @Model.Ano</p>
-<p><strong>Descripción:</strong> @Model.Descripcion</p>
-<hr />
-<a asp-action="Index">&larr; Volver al Catálogo</a>
+
+<div class="caja-loca" style="text-align: center;">
+    <h1 style="font-size: 3rem;">@Model.Titulo</h1>
+    
+    <div style="background: rgba(255, 0, 234, 0.1); padding: 20px; border-radius: 10px; margin: 20px 0; border: 1px solid var(--neon-blue);">
+        <p><strong>GÉNERO:</strong> @Model.Genero</p>
+        <p><strong>CONSOLA:</strong> @Model.Consola</p>
+        <p><strong>AÑO:</strong> @Model.Ano</p>
+    </div>
+
+    <p style="font-size: 1.8rem; color: var(--neon-green);">
+        <strong>SINOPSIS:</strong> <br />
+        @Model.Descripcion
+    </p>
+
+    <hr style="border-color: var(--neon-pink); border-width: 2px;" />
+    <a asp-action="Index" class="btn">&larr; VOLVER AL CATÁLOGO</a>
+</div>

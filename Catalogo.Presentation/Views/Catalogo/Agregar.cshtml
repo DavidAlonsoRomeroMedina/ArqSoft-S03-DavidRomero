@@ -1,28 +1,32 @@
 ﻿@model CatalogoApp.Domain.Models.Item
 
-<h1>Agregar videojuego</h1>
-<form asp-action="Agregar" method="post">
-    <div>
-        <label>Título</label>
-        <input asp-for="Titulo" />
-    </div>
-    <div>
-        <label>Género</label>
-        <input asp-for="Genero" />
-    </div>
-    <div>
-        <label>Consola</label>
-        <input asp-for="Consola" />
-    </div>
-    <div>
-        <label>Año</label>
-        <input asp-for="Ano" type="number" />
-    </div>
-    <div>
-        <label>Descripción</label>
-        <textarea asp-for="Descripcion"></textarea>
-    </div>
-    <button type="submit">Guardar</button>
-</form>
-<hr />
-<a asp-action="Index">&larr; Cancelar</a>
+<div class="caja-loca">
+    <h1>Agregar Videojuego</h1>
+    
+    <form asp-action="Agregar" method="post">
+        <div>
+            <label>Título del Juego</label>
+            <input asp-for="Titulo" placeholder="Ej: Super Mario World..." />
+        </div>
+        <div>
+            <label>Género Principal</label>
+            <input asp-for="Genero" placeholder="Ej: Hack and Slash..." />
+        </div>
+        <div>
+            <label>Consola / Plataforma</label>
+            <input asp-for="Consola" placeholder="¿Dónde se juega?" />
+        </div>
+        <div>
+            <label>Año de Lanzamiento</label>
+            <input asp-for="Ano" type="number" placeholder="Ej: 2001" />
+        </div>
+        <div>
+            <label>Descripción Épica</label>
+            <textarea asp-for="Descripcion" rows="4" placeholder="Cuéntanos por qué este juego es increíble..."></textarea>
+        </div>
+        <button type="submit" class="btn">GUARDAR EN LA BASE DE DATOS</button>
+    </form>
+
+    <hr style="border-color: var(--neon-green);" />
+    <a asp-action="Index" style="color: var(--neon-green);">&larr; Abortar Misión (Cancelar)</a>
+</div>
